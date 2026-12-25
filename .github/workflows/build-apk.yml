@@ -226,6 +226,7 @@ jobs:
           mQMAAB0rAAAAAA==
           EOF
           unzip -o project.zip
+          sed -i "s|dependencies {|dependencies {\n    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')|" app/build.gradle
           ls -la
 
       - name: Set up JDK 17
